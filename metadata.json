@@ -1,0 +1,10 @@
+{
+  "name": "Remix Smart QR Hospital Navigation System",
+  "description": "Interactive 3D indoor hospital navigation, QR checkpoint localization, Dijkstra pathfinding, movement simulation, and wrong-direction detection based on actual hospital floor plan.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
